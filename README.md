@@ -39,7 +39,7 @@ Span: 2013-01-01 to 2017-08-15 · 3,000,888 daily store-family records · 54 sto
 - **Oil price:** negative correlation with aggregate sales (r = -0.63), reflecting long-run macroeconomic trends rather than a direct causal link.
 
 ## How to run
-1. Open `RM402E_Group_Project_Complete (1).ipynb` in Google Colab
+1. Open `RM402E_Group_Project_Complete.ipynb` in Google Colab
 2. Upload the five data files listed above
 3. Runtime → Run all
 
